@@ -5,44 +5,35 @@
 	list-style: none;
 }
 
+@font-face {
+	font-family: 'Roboto Flex';
+	src: url('assets/fonts/roboto-flex-subset.woff2') format('woff2');
+	font-weight: 300 900;
+	font-stretch: 50% 100%;
+	font-style: normal;
+	font-display: swap;
+}
 body {
-	background-color: #ffffff;
-	color: #252839;
+	background-color: #111111;
+	color: #dadada;
 	margin: 0;
 	padding: 0;
-	font-family: sans-serif;
+	font-family: 'Roboto Flex';
+	font-stretch: 50%;
 }
 a {
-	color: #252839;
+	color: #dadada;
+}
+section {
+	margin: 4rem;
 }
 
 .header {
 	display: flex;
-	justify-content: center;
-	background-color: #f2b632;
-	padding: 0.4rem 1rem;
+	justify-content: space-between;
+	padding: 0.5rem 1.5rem;
+	font-size: 1.2rem;
 }
-
-nav ul {
-	display: flex;
-	gap: 0.75rem;
-}
-nav a	{
-	text-decoration: none;
-}
-nav a[aria-current="page"],
-nav a[aria-current="location"] {
-	font-weight: 600;
-	text-decoration: underline wavy currentColor;
-}
-nav a:focus-visible {
-	outline: 2px solid currentColor;
-	outline-offset: 3px;
-}
-nav a:hover {
-	text-decoration: underline wavy currentColor;
-}
-
 .brand {
 	display: inline-flex;
 	align-items: center;
@@ -50,8 +41,48 @@ nav a:hover {
 }
 .mark {
 	display: block;
-	width: 40px;
-	height: 40px;
+	width: 0px;
+	height: 0px;
 	border-radius: 50%;
 	background-color: #ffffff;
+}
+
+nav ul {
+	display: inline-flex;
+	align-items: flex-end;
+	gap: 1rem;
+}
+nav a	{
+	font-size: 1.4rem;
+	text-decoration: none;
+}
+nav a:hover {
+	opacity: .85;
+}
+nav a[aria-current="page"],
+nav a[aria-current="location"] {
+	font-weight: 700;
+}
+nav .dot {
+	display: inline-block;
+	width: 6px;
+	height: 6px;
+	margin-bottom: 5px;
+	background-color: #dadada;
+}
+
+
+.hero h1 {
+	text-transform: uppercase;
+	font-weight: 900;
+	font-style: italic;
+	font-stretch: 100%;
+	margin: 0;
+	font-size: 2.6rem;
+}
+.hero p {
+	font-size: 1.15rem;
+	font-weight: 500;
+	margin: 0;
+	opacity: .8;
 }
