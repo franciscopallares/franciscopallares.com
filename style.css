@@ -1,7 +1,7 @@
 *,
 *::before,
 *::after {
-box-sizing: border-box;
+	box-sizing: border-box;
 }
 
 @font-face {
@@ -28,6 +28,7 @@ body {
 	color: #dadada;
 	font-family: "Roboto Flex", system-ui, sans-serif;
 	font-stretch: 50%;
+	font-size: 1.1rem;
 }
 
 a {
@@ -47,7 +48,7 @@ main {
 .header {
 	display: flex;
 	justify-content: flex-end;
-	padding: 0rem;
+	padding: 1rem;
 	font-size: 1.2rem;
 	width: 100%;
 }
@@ -73,7 +74,6 @@ nav a:focus-visible {
 
 nav a[aria-current="page"],
 nav a[aria-current="location"] {
-	font-weight: 700;
 	background-color: #dadada;
 	color: #111111;
 	opacity: 1;
@@ -109,4 +109,8 @@ nav .square {
 	font-size: 1.15rem;
 	font-weight: 500;
 	margin: 0;
+}
+
+#bio mark {
+	background-color: #fff;
 }
