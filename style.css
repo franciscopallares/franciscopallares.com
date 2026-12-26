@@ -23,7 +23,7 @@ body {
 	min-height: 100dvh;
 	margin: 0;
 	padding: 0;
-	overflow: clip;
+/* 	overflow: clip; */
 	background-color: #111111;
 	color: #dadada;
 	font-family: "IBM Plex Sans", system-ui, sans-serif;
@@ -111,6 +111,23 @@ nav .square {
 	font-weight: 500;
 }
 
+.demos {
+}
+.demos-grid {
+	flex: 1;
+	display: flex;
+	flex-wrap: wrap;
+}
+.demo-card {
+	width: 200px;
+}
+
+.contact {
+	text-align: center;
+}
+.contact p {
+	font-size: 1.1rem;
+}
 .contact a {
 	font-size: 1.2rem;
 }
