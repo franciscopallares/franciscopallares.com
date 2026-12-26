@@ -5,8 +5,8 @@
 }
 
 @font-face {
-	font-family: 'Roboto Flex';
-	src: url('assets/fonts/roboto-flex-subset.woff2') format('woff2');
+	font-family: 'IBM Plex Sans';
+	src: url('assets/fonts/ibm-plex-subset.woff2') format('woff2');
 	font-weight: 300 900;
 	font-stretch: 50% 100%;
 	font-style: normal;
@@ -26,50 +26,52 @@ body {
 	overflow: clip;
 	background-color: #111111;
 	color: #dadada;
-	font-family: "Roboto Flex", system-ui, sans-serif;
+	font-family: "IBM Plex Sans", system-ui, sans-serif;
 	font-stretch: 50%;
-	font-size: 1.1rem;
+	font-size: 16px;
 }
 
 a {
 	color: #dadada;
 }
 
-section {
-	margin: 4rem;
-}
-
 main {
 	flex: 1 1 auto;
 	min-height: 0;
 	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	padding-bottom: 4rem;
 }
 
 .header {
 	display: flex;
-	justify-content: flex-end;
-	padding: 1rem;
-	font-size: 1.2rem;
+	justify-content: center;
+	padding: 1rem 1rem;
 	width: 100%;
 }
 
 nav ul {
-	display: inline-flex;
-	align-items: flex-end;
-	gap: 1rem;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	align-items: center;
+	gap: 1.25rem;
 	margin: 0;
 	padding: 0;
 	list-style: none;
 }
 
 nav a {
-	font-size: 1.4rem;
+	font-size: 1.3rem;
 	text-decoration: none;
+	font-weight: 500;
 }
 
 nav a:hover,
 nav a:focus-visible {
-	opacity: 0.85;
+	opacity: 0.8;
 }
 
 nav a[aria-current="page"],
@@ -88,15 +90,6 @@ nav .square {
 	background-color: #dadada;
 }
 
-.hero {
-	flex: 1 1 auto;
-	display: flex;
-	flex-direction: column;
-	justify-content: center;
-	align-items: flex-start;
-	margin: 0 4rem;
-}
-
 .hero h1 {
 	text-transform: uppercase;
 	font-weight: 900;
@@ -105,12 +98,19 @@ nav .square {
 	margin: 0;
 }
 
-.hero p {
-	font-size: 1.15rem;
-	font-weight: 500;
+.bio ul {
+	text-align: center;
+	list-style: none;
 	margin: 0;
+	padding: 0;
+	display: grid;
+	gap: 0.75rem;
+}
+.bio li {
+	font-size: 1.2rem;
+	font-weight: 500;
 }
 
-#bio mark {
-	background-color: #fff;
+.contact a {
+	font-size: 1.2rem;
 }
