@@ -13,7 +13,8 @@
 	font-display: swap;
 }
 @media (prefers-reduced-motion: reduce) {
-	.demo-card img {
+	.demo-card img,
+  .demo-card figcaption {
 		transition: none;
 	}
 }
@@ -68,7 +69,7 @@ nav ul {
 }
 
 nav a {
-	font-size: 1.3rem;
+	font-size: 1.1rem;
 	text-decoration: none;
 	font-weight: 500;
 }
@@ -123,7 +124,6 @@ nav .square {
 
 .demos {
 	width: 100%;
-  display: none;
 }
 .demos-grid {
 	flex: 1;
@@ -142,17 +142,18 @@ nav .square {
 }
 .demo-card figcaption {
   position: absolute;
-  top: 50%;
-  right: 0;
-  left: 0;
-  font-size: 2rem;
+  inset: 50% 0 auto 0;
+	transform: translateY(-50%);
+  font-size: 3rem;
   font-weight: 900;
-  color: rgba(255, 255, 255, 0.5);
+  color: #666666;
+  pointer-events: none;
+ 	line-height: 1;
+  transition: opacity 300ms ease-in;
 }
 .demo-card a {
 	display: block;
 	overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.05);
 }
 .demo-card img {
 	display: block;
@@ -160,14 +161,15 @@ nav .square {
 	width: 100%;
 	height: 100%;
 	transform: scale(1);
-	transition: all 300ms ease;
+	transition: transform 300ms ease-in-out, opacity 300ms ease-in-out;
 	will-change: transform, opacity;
 	opacity: .2;
 }
 .demo-card:hover figcaption {
-  display: none;
+  opacity: 0;
 }
 .demo-card:hover img,
+.demo-card:focus-within figcaption,
 .demo-card:focus-within img {
 	opacity: 1;
 	/* transform: scale(1.04); */
@@ -185,3 +187,13 @@ nav .square {
 .contact a {
 	font-size: 1.2rem;
 }
+
+@media (max-width: 470px) {
+  nav ul {
+    flex-wrap: nowrap;
+  }
+  nav a:not([aria-current="page"]):not([aria-current="location"]) .nav-label {
+    display: none;
+  }
+}
+
